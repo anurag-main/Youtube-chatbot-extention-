@@ -1,0 +1,20 @@
+# Environment files
+*.env
+.env
+
+# Python virtual envs
+venv/
+backend/venv/
+backend/app/venv/
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# Chroma / vector DB
+chroma_data/
+backend/app/chroma_data/
+
+# OS files
+.DS_Store
+Thumbs.db
